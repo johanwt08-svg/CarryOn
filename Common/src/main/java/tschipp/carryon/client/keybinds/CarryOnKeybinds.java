@@ -35,9 +35,9 @@ public class CarryOnKeybinds
 	public static void registerKeybinds(Consumer<KeyMapping> registrar)
 	{
 		if(Services.PLATFORM.isModLoaded("amecsapi"))
-			carryKey = new ConflictFreeKeyMapping("key.carry.desc", InputConstants.KEY_LSHIFT, "key.carry.category");
+			carryKey = new ConflictFreeKeyMapping("key.carry.desc", InputConstants.KEY_L, "key.carry.category");
 		else
-			carryKey = new ConflictFreeKeyMapping("key.carry.desc", Services.PLATFORM.getPlatformName().equals("Forge") ? InputConstants.KEY_LSHIFT : InputConstants.UNKNOWN.getValue(), "key.carry.category");
+			carryKey = new ConflictFreeKeyMapping("key.carry.desc", Services.PLATFORM.getPlatformName().equals("Forge") ? InputConstants.KEY_L : InputConstants.UNKNOWN.getValue(), "key.carry.category");
 
 		registrar.accept(carryKey);
 	}
